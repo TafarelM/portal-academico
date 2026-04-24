@@ -1,0 +1,23 @@
+@model LoginViewModel
+
+<h2>Login</h2>
+
+<form asp-action="Login" method="post">
+
+    <input asp-for="Email" placeholder="Email" />
+    <br />
+
+    <input asp-for="Password" type="password" placeholder="Password" />
+    <br />
+
+    <label>
+        <input asp-for="RememberMe" /> Recordarme
+    </label>
+
+    <br />
+
+    <button type="submit">Entrar</button>
+
+</form>
+
+@Html.ValidationSummary()

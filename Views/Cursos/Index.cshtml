@@ -1,0 +1,23 @@
+@model IEnumerable<PortalAcademico.Data.Curso>
+
+<h2>Lista de Cursos</h2>
+
+<a href="/Cursos/Create">Crear Nuevo</a>
+
+<table border="1">
+    <tr>
+        <th>Codigo</th>
+        <th>Nombre</th>
+        <th>Creditos</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Codigo</td>
+        <td>@item.Nombre</td>
+        <td>@item.Creditos</td>
+    </tr>
+}
+</table>
+

@@ -1,0 +1,26 @@
+@model PortalAcademico.Data.Matricula
+
+<h2>Nueva Matricula</h2>
+
+<form asp-action="Create" method="post">
+    @Html.AntiForgeryToken()
+
+    <div>
+        <label>Curso</label>
+
+        <select asp-for="CursoId"
+                class="form-control"
+                asp-items="ViewBag.Cursos">
+        </select>
+
+        <span asp-validation-for="CursoId" class="text-danger"></span>
+    </div>
+
+    <br />
+
+    <button type="submit">Guardar</button>
+
+    <div style="color:red">
+        @Html.ValidationSummary()
+    </div>
+</form>

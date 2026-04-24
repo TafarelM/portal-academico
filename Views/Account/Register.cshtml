@@ -1,0 +1,17 @@
+@model RegisterViewModel
+
+<h2>Registro</h2>
+
+<form asp-action="Register" method="post">
+
+    <input asp-for="Email" placeholder="Email" />
+    <br />
+
+    <input asp-for="Password" type="password" placeholder="Password" />
+    <br />
+
+    <button type="submit">Registrar</button>
+
+</form>
+
+@Html.ValidationSummary()

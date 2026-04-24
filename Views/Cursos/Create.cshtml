@@ -1,0 +1,23 @@
+@model PortalAcademico.Data.Curso
+
+<h2>Crear Curso</h2>
+
+<form asp-action="Create">
+    <div>
+        <label>Codigo</label>
+        <input asp-for="Codigo" />
+    </div>
+
+    <div>
+        <label>Nombre</label>
+        <input asp-for="Nombre" />
+    </div>
+
+    <div>
+        <label>Creditos</label>
+        <input asp-for="Creditos" />
+    </div>
+
+    <button type="submit">Guardar</button>
+</form>
+

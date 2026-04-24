@@ -1,0 +1,22 @@
+@model IEnumerable<PortalAcademico.Data.Matricula>
+
+<h2>Matriculas</h2>
+
+<a href="/Matriculas/Create">Nueva</a>
+
+<table border="1">
+    <tr>
+        <th>Curso</th>
+        <th>Usuario</th>
+        <th>Fecha</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Curso?.Nombre</td>
+        <td>@item.UsuarioId</td>
+        <td>@item.FechaRegistro</td>
+    </tr>
+}
+</table>
